@@ -80,3 +80,8 @@ Nice to haves:
 * [Client First CRM](https://www.clientfirstcrm.com/)
   * CRM for small businesses, financial advisors, real estate agents and small teams
   * LiveView is used in all UI and frontend pieces
+
+* [Tymeslot](https://tymeslot.app)
+  * Open-source meeting scheduling platform — configure your availability, create meeting types, and share a booking link
+  * Entirely built with LiveView: real-time slot loading with timezone detection, availability grid editor, live theme customisation with instant preview, webhook automation, multi-step onboarding wizard, and an embeddable booking widget
+  * [Open Source](https://github.com/Tymeslot/tymeslot)
