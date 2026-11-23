@@ -80,3 +80,9 @@ Nice to haves:
 * [Client First CRM](https://www.clientfirstcrm.com/)
   * CRM for small businesses, financial advisors, real estate agents and small teams
   * LiveView is used in all UI and frontend pieces
+
+* [Firmowid](https://firmowid.pl)
+  * Invoicing, bank reconciliation and time tracking for small service businesses, with Poland's KSeF e-invoicing built in.
+  * The whole UI is LiveView, including the live time tracker, the inbox with transaction-to-invoice matching and the invoice forms. Built on Ash Framework.
+  * Requires sign up; there is a free plan with unlimited invoices.
+  * [Open Source](https://github.com/Alergeek-Ventures/firmowid) (AGPL-3.0)
